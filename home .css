@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gamer's Society</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+
+<body>
+<header>
+    <h1>Gamer's Society</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">Games</a>
+        <a href="contact.html">Community</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <img src="images/tech.jpg" alt="Gaming setup with controller and monitor">
+    <h2>Welcome to Gamer's Society</h2>
+    <p>A place built by gamers, for gamers.</p>
+</section>
+
+<section>
+    <h2>Our Purpose</h2>
+    <p>
+        The purpose of the Gamer's Society website is to inform and give insight into the latest, hottest releases 
+        for people to discuss and share within dedicated forums and review blogs. This website is made by gamers, 
+        for gamers, with topics ranging from classic era games to new ones released today for modern audiences and consoles.
+    </p>
+
+    <p>
+        This site is meant to be fun and engaging, allowing users to share thoughtful insights into the games they are 
+        playing or would like to play while also socializing with fellow gamers on a wide range of topics.
+    </p>
+
+    <p>
+        While the platform is not designed for monetary gain, donations may be offered to passionate contributors 
+        as a way to give back to the community.
+    </p>
+</section>
+
+<section>
+    <h2>Explore More</h2>
+    <ul>
+        <li><a href="https://www.ign.com" target="_blank">IGN Gaming News</a></li>
+        <li><a href="https://www.gamespot.com" target="_blank">GameSpot Reviews</a></li>
+    </ul>
+</section>
+
+<footer>
+    <p>&copy; 2026 Gamer's Society</p>
+</footer>
+</body>
+</html>

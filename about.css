@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Games - Gamer's Society</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<header>
+    <h1>Game Categories</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">Games</a>
+        <a href="contact.html">Community</a>
+    </nav>
+</header>
+
+<section>
+    <h2>Our Audience</h2>
+    <p>
+        Gamer's Society is designed for gamers of all ages, but is best suited for users ages 16 and older. 
+        Some games discussed may include intense action, violence, or serious themes that younger audiences 
+        may not fully understand.
+    </p>
+
+    <p>
+        Once inside the site, users should feel at home—ready to connect, socialize, and engage in meaningful 
+        discussions with gamers from around the world.
+    </p>
+</section>
+
+<section>
+    <h2>Popular Game Types</h2>
+
+    <table>
+        <tr>
+            <th>Genre</th>
+            <th>Example Games</th>
+            <th>Popularity</th>
+        </tr>
+        <tr>
+            <td>Action</td>
+            <td>Call of Duty, God of War</td>
+            <td>High</td>
+        </tr>
+        <tr>
+            <td>RPG</td>
+            <td>Final Fantasy, Elden Ring</td>
+            <td>Very High</td>
+        </tr>
+        <tr>
+            <td>Classic</td>
+            <td>Super Mario, Tetris</td>
+            <td>Timeless</td>
+        </tr>
+    </table>
+</section>
+
+<section>
+    <img src="images/campus.jpg" alt="Gamers playing together">
+</section>
+
+<footer>
+    <p>&copy; 2026 Gamer's Society</p>
+</footer>
+</body>
+</html>
